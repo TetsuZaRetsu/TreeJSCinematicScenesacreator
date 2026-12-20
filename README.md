@@ -21,7 +21,11 @@ with notes in [`showcase/SKILL-SHOWCASE.md`](showcase/SKILL-SHOWCASE.md).
 ![Guitar from above](showcase/04-guitar-from-above.jpg)
 ![Bookshelf](showcase/05-bookshelf.jpg)
 
-Video: [`showcase/guitar-room-showcase.mp4`](showcase/guitar-room-showcase.mp4)
+![10-second flight through the room](showcase/guitar-room-preview.gif)
+
+Full-quality video: [`showcase/guitar-room-showcase.mp4`](showcase/guitar-room-showcase.mp4)
+
+<video src="https://github.com/web-depYahyobek/TreeJSCinematicScenesacreator/raw/main/showcase/guitar-room-showcase.mp4" controls muted width="100%"></video>
 
 ---
 Model: Claude Sonnet 5.5 · Effort: High
